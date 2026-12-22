@@ -13,6 +13,7 @@ async fn plan_booklet(range: String, total: u32, sig: usize, rtl: bool) -> Resul
 
 fn main() {
     tauri::Builder::default()
+        .plugin(tauri_plugin_opener::init())
         .invoke_handler(tauri::generate_handler![plan_booklet])
         .run(tauri::generate_context!())
         .expect("failed to start MOTION PRINT");
