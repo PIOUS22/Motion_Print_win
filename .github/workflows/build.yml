@@ -15,6 +15,9 @@ jobs:
       - run: npm install
       - run: cargo test -p mp-core
       - run: npm run tauri build -- --bundles nsis
+        env:
+          VITE_REPO: ${{ github.repository }}
+          VITE_BUILD: ${{ github.run_number }}
       - name: Publish release
         shell: bash
         env:
