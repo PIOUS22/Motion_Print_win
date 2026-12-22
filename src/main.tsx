@@ -9,6 +9,7 @@ import "@fontsource/ibm-plex-sans/400.css";
 import "@fontsource/ibm-plex-sans/600.css";
 import "@fontsource/ibm-plex-mono/400.css";
 import "./theme.css";
+import { UpdateNotice } from "./update";
 
 type Side = [number | null, number | null];
 type Sheet = [Side, Side];
@@ -78,6 +79,7 @@ function App() {
         {NAV.map(v => <button key={v} className={v === view ? "btn on" : "btn"} style={{ justifyContent: "flex-start", borderColor: "transparent", flex: "none" }} onClick={() => setView(v)}>{v}</button>)}
       </nav>
       <main style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column" }}>
+        <UpdateNotice />
         <header className="row" style={{ justifyContent: "space-between", padding: "14px 20px", background: "var(--sf)", borderBottom: "1px solid var(--ln)" }}>
           <div><h1 style={{ margin: 0, fontSize: 20 }}>{view}</h1><div className="mu">{file ? `${file.name} · ${file.doc.numPages} pages` : "No PDF open"}</div></div>
           <div className="row">
