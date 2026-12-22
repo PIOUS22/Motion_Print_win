@@ -1,0 +1,4 @@
+{"productName":"MOTION PRINT","version":"0.1.0","identifier":"com.motionprint.desktop",
+"build":{"beforeDevCommand":"npm run dev","beforeBuildCommand":"npm run build","devUrl":"http://localhost:5173","frontendDist":"../dist"},
+"app":{"windows":[{"title":"MOTION PRINT","width":1100,"height":800}],"security":{"csp":null}},
+"bundle":{"active":true,"targets":["nsis","msi"],"icon":["icons/icon.ico"]}}
